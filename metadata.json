@@ -1,0 +1,6 @@
+{
+  "name": "Real Phone Repair Simulator 3D",
+  "description": "An ultra-realistic 3D smartphone repair workshop simulator featuring detailed multi-part phones, interactive precision tools, diagnostics, career progression, and micro-soldering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
